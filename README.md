@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi all, I'm Lincoln461 ⚡
 
-<!--
-**Lincoln461/Lincoln461** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+There is no place like ~. Full-stack engineer.
 
-Here are some ideas to get you started:
+> Morning — Database engineer · Python · Indonesian & Mandarin · sketching
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Who am I
+
+- 🎯 Interested in type systems and performance
+- 🌱 Learning Dutch and Finnish
+- 💬 Ask me about self-hosting
+- 🗣️ Native Greek, fluent Serbian
+
+### Toolbox
+
+- `Go & Docker`
+- `Zig`
+- `TypeScript, React & Node.js`
+- `Java`
+- `Haskell`
+- `C#`
+
+### On my radar
+
+- type systems
+- performance
+
+### Right now
+
+- 📚 Learning C++ and C#
+- 🧪 Exploring APIs
+
+### Beyond code
+
+- Loves gaming and reading
+- Happiest with a coffee and a blank page
+
+_Thanks for reading — feel free to look around._
